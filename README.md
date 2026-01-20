@@ -1,0 +1,2 @@
+# Ai-hackatonn
+Ai uchun
